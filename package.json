@@ -1,6 +1,14 @@
 {
-  "name": "Layered Architecture",
+  "name": "layered-architecture",
   "version": "1.0.0",
   "main": "index.js",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
